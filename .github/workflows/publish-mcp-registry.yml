@@ -1,12 +1,12 @@
-# Publishes server.json to the official MCP Registry (registry.modelcontextprotocol.io).
-# Runs only when a person starts it. Raise "version" in server.json before each run: a published version can't be changed.
+# Publishes server.json to the official MCP Registry. A person starts it by hand.
+# Raise "version" in server.json before each run: a published version can't be changed.
 name: Publish to MCP Registry
 
 on:
   workflow_dispatch:
 
 permissions:
-  id-token: write # Signs in to the registry as this GitHub organization. No secret is stored.
+  id-token: write
   contents: read
 
 jobs:
