@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.completelaboratories/complete",
+  "title": "Complete",
+  "description": "Plan workouts and activities with other people: draft a plan, pick a time and place, and invite.",
+  "version": "1.0.0",
+  "websiteUrl": "https://completelabs.com/about/",
+  "repository": {
+    "url": "https://github.com/completelaboratories/complete-ai-plugins",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/completelaboratories/complete-ai-plugins/main/assets/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.completelabs.com"
+    }
+  ]
+}

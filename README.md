@@ -7,7 +7,7 @@ This repository holds the public connection files for Complete's remote MCP
 server, so an AI assistant can work with your Complete activities on your
 behalf. It contains no backend code and no credentials.
 
-## Status (November 2026)
+## Status (December 2026)
 
 | | |
 |---|---|
@@ -15,7 +15,7 @@ behalf. It contains no backend code and no credentials.
 | Access | Complete is for people 13 and over with a guardian, 18 and over otherwise. Each assistant also has its own minimum age (Claude: 18 or older). New users create a Complete account on the sign-in page; Complete asks your age the first time you connect. |
 | Verified end to end | ChatGPT, as a custom MCP server. Last verified per assistant: see [TESTING.md](TESTING.md). |
 | Sign-in open to | Any assistant that supports remote MCP servers with OAuth: Claude, Gemini, Grok, Muse and others can register and reach Complete's sign-in. Not yet tested end to end with a real account. |
-| Assistant directories | Not submitted. Complete is not listed in any assistant's plugin or connector directory yet. |
+| Assistant directories | Claude's connector directory, as a community connector, since November 2026. |
 
 The server lives at the root of `mcp.completelabs.com`, with no path.
 
@@ -42,7 +42,8 @@ activities at any time on the Complete website.
 ## Tools
 
 The full guide for assistants, with when to use each tool, is
-[skills/complete-context/SKILL.md](skills/complete-context/SKILL.md). Which
+[skills/complete-context/SKILL.md](skills/complete-context/SKILL.md). What each
+tool changes and who it reaches is in [TOOLS.md](TOOLS.md). Which
 tools appear depends on what is turned on for your account.
 
 The assistant can call these:
@@ -121,6 +122,8 @@ share page on the Complete website.
 | Gemini | gemini.google.com → Connected apps → add a custom app ([Google's help](https://support.google.com/gemini/answer/17209137)) | Google limits this to personal accounts in the US, 18 or over |
 | Grok | grok.com → Connectors → New connector → Custom | xAI limits custom connectors to some plans |
 | Muse (Meta AI) | Add a custom connector in Muse | |
+| VS Code | Command Palette → MCP: Add Server → HTTP | |
+| Cursor | Add a remote MCP server with the address | |
 | Codex | `clients/codex.toml` (disabled by default) | Limited to the read-only tools |
 | Gemini CLI | `gemini-extension.json`, `GEMINI.md` | Limited to the read-only tools |
 | Antigravity | `adapters/antigravity/` (disabled by default) | |
