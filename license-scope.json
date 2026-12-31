@@ -7,7 +7,6 @@
     "GEMINI.md",
     "LICENSE",
     "README.md",
-    "TESTING.md",
     "adapters/antigravity/mcp_config.json",
     "adapters/antigravity/plugin.json",
     "assets/NOTICE.md",
@@ -20,6 +19,7 @@
     "skills/complete-context/SKILL.md"
   ],
   "reserved_files": [
+    "assets/icon-512.png",
     "assets/alt-logo.png",
     "assets/brand-logo.png",
     "assets/logo-square-draft.png",

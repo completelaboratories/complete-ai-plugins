@@ -3,7 +3,19 @@
   "mcpServers": {
     "complete": {
       "type": "streamable-http",
-      "url": "https://mcp.completelabs.com"
+      "url": "https://mcp.completelabs.com",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.completelabs.com/oauth/authorize",
+            "tokenUrl": "https://mcp.completelabs.com/oauth/token",
+            "client": {
+              "mode": "cimd"
+            }
+          }
+        }
+      }
     }
   }
 }

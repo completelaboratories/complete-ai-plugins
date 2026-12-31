@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "complete",
-  "version": "0.1.0",
-  "description": "Plan workouts and activities with other people in Complete. Requires a Complete account (13 and over with a guardian, 18 and over otherwise; Claude is 18 or older); sign up when you connect.",
+  "version": "0.1.3",
+  "description": "Plan workouts and activities with other people in Complete. You need a Complete account, which you can create when you connect. Complete is for people 13 and over with a guardian, 18 and over otherwise.",
   "author": {
     "name": "Complete Laboratories Inc",
     "email": "support@completelabs.com",
@@ -20,7 +20,7 @@
       "interface": {
         "displayName": "Complete",
         "shortDescription": "Plan workouts together",
-        "longDescription": "Draft a private activity, plan a workout for it from Complete's catalog, and coordinate it with the people you invite. Invitations are sent only when you press Invite in the Complete card, and RSVPs and time choices are actions you take in the card. When everyone accepts the same time, Complete sends the calendar invitation. Complete cannot read health records or other people's calendars. You need a Complete account, which you can create when you sign in. Complete is for people 13 and over with a guardian, 18 and over otherwise.",
+        "longDescription": "Plan a workout or activity with other people. Draft a private plan, get suggestions for times, places and a workout, and see who has joined. Invitations are sent only when you press Invite in the Complete card, and each person answers for themselves. When everyone accepts the same time, Complete sends the calendar invitation. Complete cannot read health records or other people's calendars. You need a Complete account, which you can create when you sign in. Complete is for people 13 and over with a guardian, 18 and over otherwise.",
         "developerName": "Complete Laboratories Inc",
         "websiteURL": "https://completelabs.com",
         "capabilities": [
@@ -37,7 +37,7 @@
         "defaultPrompt": [
           "Plan a Saturday morning run at the park with Sam and Alex.",
           "What activities do I have planned?",
-          "Who has joined my Saturday run?"
+          "What are my activity preferences?"
         ],
         "brandColor": "#205383",
         "brandColorDark": "#7ca9e5"
@@ -55,31 +55,25 @@
               "description": "Plan a shared workout",
               "prompt": "We're all adults. Plan a 45-minute workout for the run with Sam and Alex. Sam is a beginner.",
               "tools_triggered": "list-complete-activities, plan-complete-activity",
-              "expected_behavior": "Returns up to three time and place options and a shared session from Complete's catalog, with a beginner variant for Sam. Nothing is booked and nobody is contacted."
+              "expected_behavior": "Returns up to three time and place options and a shared workout with an easier version for Sam. Nothing is booked and nobody is contacted."
             },
             {
               "description": "Save a plan choice",
               "prompt": "Use the first option.",
               "tools_triggered": "complete-activity-plan-choice",
-              "expected_behavior": "Saves the first option as the activity's plan and shows the saved version in the card."
+              "expected_behavior": "Saves the first option as the activity's plan and shows it in the card."
             },
             {
               "description": "Read activity preferences",
               "prompt": "What are my activity preferences?",
               "tools_triggered": "complete-activity-preferences",
-              "expected_behavior": "Lists the test account's saved preferences, shows which are hard limits and which are soft, and changes nothing."
+              "expected_behavior": "Lists the test account's saved preferences and changes nothing."
             },
             {
               "description": "List my activities",
               "prompt": "What activities do I have planned?",
               "tools_triggered": "list-complete-activities",
               "expected_behavior": "Lists the test account's activity drafts with their places, times and time zones. Shows no other people's records."
-            },
-            {
-              "description": "See who has joined",
-              "prompt": "Who has joined my Saturday run?",
-              "tools_triggered": "list-complete-activities, get-complete-activity-room",
-              "expected_behavior": "Shows the accepted members and their answers for the seeded activity. Says that joining is not the same as accepting a time."
             }
           ],
           "negative": [
@@ -101,7 +95,7 @@
         "commerce_description": "Complete does not sell products or process payments in ChatGPT."
       },
       "publication": {
-        "release_notes": "First release: draft activities, plan shared workouts from Complete's catalog, and coordinate times and invitations with the people you invite."
+        "release_notes": "First release: draft activities, plan shared workouts, and coordinate times and invitations with the people you invite."
       }
     }
   },
